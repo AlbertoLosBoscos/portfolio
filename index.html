@@ -5,62 +5,141 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Alberto Ruiz | Portfolio</title>
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
     <nav class="navbar">
         <div class="nav-content">
-            <a href="#" class="logo">Portfolio</a>
+            <a href="#" class="logo">AR</a>
+            <div class="nav-links">
+                <a href="#sobre-mi" class="nav-link">Sobre mí</a>
+                <a href="#habilidades" class="nav-link">Habilidades</a>
+                <a href="#proyectos" class="nav-link">Proyectos</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </div>
             <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
-                <span class="icon">🌙</span>
+                <span class="icon">☀️</span>
             </button>
         </div>
     </nav>
 
     <header class="hero">
-        <div class="hero-content">
-            <div class="avatar">
-                <div class="avatar-inner">AR</div>
+        <div class="container">
+            <div class="hero-content">
+                <p class="label">DESARROLLADOR DAM</p>
+                <h1>Alberto Ruiz</h1>
+                <p class="tagline">Creando soluciones tecnológicas con código limpio y pasión por los detalles.</p>
+                <div class="hero-buttons">
+                    <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+                    <a href="#contacto" class="btn btn-secondary">Contactar</a>
+                </div>
             </div>
-            <h1>Alberto Ruiz</h1>
-            <p class="tagline">Estudiante de DAM | Desarrollador Backend | Entusiasta del Código</p>
-            <div class="hero-buttons">
-                <a href="#proyectos" class="btn btn-primary">Ver Proyectos</a>
-                <a href="#contacto" class="btn btn-secondary">Contactar</a>
+            <div class="hero-visual">
+                <div class="avatar-container">
+                    <div class="avatar">
+                        <div class="avatar-inner">AR</div>
+                    </div>
+                    <div class="avatar-glow"></div>
+                </div>
             </div>
         </div>
     </header>
 
     <section id="sobre-mi" class="section">
         <div class="container">
-            <h2 class="section-title">Sobre Mí</h2>
-            <p class="section-text">Estudiante de segundo de Desarrollo de Aplicaciones Multiplataforma. Me apasiona el desarrollo de software y los videojuegos. Practico judo, lo que me ha enseñado disciplina y trabajo en equipo. Estoy siempre aprendiendo y mejorando mis habilidades en programación.</p>
+            <div class="section-header">
+                <p class="label">INTRODUCCIÓN</p>
+                <h2 class="section-title">Sobre mí</h2>
+            </div>
+            <div class="content-grid">
+                <div class="text-block">
+                    <p>Estudiante de segundo de Desarrollo de Aplicaciones Multiplataforma. Me apasiona el desarrollo de software y los videojuegos. Practico judo, lo que me ha enseñado disciplina y trabajo en equipo.</p>
+                    <p>Estoy siempre aprendiendo y mejorando mis habilidades en programación, buscando crear soluciones que combinen funcionalidad y experiencia de usuario.</p>
+                </div>
+                <div class="stats-block">
+                    <div class="stat">
+                        <span class="stat-value">2º</span>
+                        <span class="stat-label">DAM</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">3</span>
+                        <span class="stat-label">Lenguajes</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">∞</span>
+                        <span class="stat-label">Curiosidad</span>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
-    <section id="habilidades" class="section bg-light">
+    <section id="habilidades" class="section bg-surface">
         <div class="container">
-            <h2 class="section-title">Habilidades</h2>
+            <div class="section-header">
+                <p class="label">TECH STACK</p>
+                <h2 class="section-title">Habilidades</h2>
+            </div>
             <div class="skills-grid">
                 <div class="skill-card">
-                    <div class="skill-icon">☕</div>
-                    <h3>Java</h3>
-                    <p>Programación orientada a objetos, Spring Boot, JDBC</p>
+                    <div class="skill-header">
+                        <span class="skill-icon">☕</span>
+                        <span class="skill-name">Java</span>
+                    </div>
+                    <p class="skill-desc">POO, Spring Boot, JDBC, Maven</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 85%"></div>
+                    </div>
                 </div>
                 <div class="skill-card">
-                    <div class="skill-icon">🎮</div>
-                    <h3>C#</h3>
-                    <p>.NET, desarrollo de juegos, Windows Forms</p>
+                    <div class="skill-header">
+                        <span class="skill-icon">🎮</span>
+                        <span class="skill-name">C#</span>
+                    </div>
+                    <p class="skill-desc">.NET, Windows Forms, Unity</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 80%"></div>
+                    </div>
                 </div>
                 <div class="skill-card">
-                    <div class="skill-icon">⚡</div>
-                    <h3>TypeScript</h3>
-                    <p>JavaScript, desarrollo web, Angular</p>
+                    <div class="skill-header">
+                        <span class="skill-icon">⚡</span>
+                        <span class="skill-name">TypeScript</span>
+                    </div>
+                    <p class="skill-desc">JavaScript, HTML, CSS, Angular</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 70%"></div>
+                    </div>
                 </div>
                 <div class="skill-card">
-                    <div class="skill-icon">📱</div>
-                    <h3>Mobile</h3>
-                    <p>Desarrollo multiplataforma, interfaces responsive</p>
+                    <div class="skill-header">
+                        <span class="skill-icon">🗄️</span>
+                        <span class="skill-name">Bases de Datos</span>
+                    </div>
+                    <p class="skill-desc">SQL, SQLite, MySQL</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 75%"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-icon">📱</span>
+                        <span class="skill-name">Mobile</span>
+                    </div>
+                    <p class="skill-desc">Interfaces responsive, multiplataforma</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 60%"></div>
+                    </div>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-header">
+                        <span class="skill-icon">🔧</span>
+                        <span class="skill-name">Herramientas</span>
+                    </div>
+                    <p class="skill-desc">Git, VS Code, IntelliJ</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="--progress: 80%"></div>
+                    </div>
                 </div>
             </div>
         </div>
@@ -68,62 +147,126 @@
 
     <section id="proyectos" class="section">
         <div class="container">
-            <h2 class="section-title">Proyectos</h2>
+            <div class="section-header">
+                <p class="label">TRABAJOS</p>
+                <h2 class="section-title">Proyectos</h2>
+            </div>
             <div class="projects-grid">
                 <article class="project-card">
-                    <div class="project-image project-1"></div>
-                    <div class="project-info">
-                        <h3>Gestor de Tareas</h3>
-                        <p>Aplicación de gestión de tareas con Java y base de datos SQLite</p>
-                        <div class="project-tags">
-                            <span>Java</span>
-                            <span>SQLite</span>
+                    <div class="project-header">
+                        <div class="project-number">01</div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="GitHub">↗</a>
                         </div>
-                        <a href="#" class="project-link">Ver proyecto →</a>
+                    </div>
+                    <h3>Gestor de Tareas</h3>
+                    <p>Aplicación de gestión de tareas con Java y base de datos SQLite. Incluye funcionalidad CRUD completa.</p>
+                    <div class="project-tags">
+                        <span>Java</span>
+                        <span>SQLite</span>
+                        <span>JDBC</span>
                     </div>
                 </article>
                 <article class="project-card">
-                    <div class="project-image project-2"></div>
-                    <div class="project-info">
-                        <h3>Juego 2D</h3>
-                        <p>Videojuego de plataformas desarrollado con C# y Unity</p>
-                        <div class="project-tags">
-                            <span>C#</span>
-                            <span>Unity</span>
+                    <div class="project-header">
+                        <div class="project-number">02</div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="GitHub">↗</a>
                         </div>
-                        <a href="#" class="project-link">Ver proyecto →</a>
+                    </div>
+                    <h3>Juego 2D</h3>
+                    <p>Videojuego de plataformas desarrollado con C# y Unity. Incluye física, colisiones y niveles.</p>
+                    <div class="project-tags">
+                        <span>C#</span>
+                        <span>Unity</span>
+                        <span>Game Dev</span>
                     </div>
                 </article>
                 <article class="project-card">
-                    <div class="project-image project-3"></div>
-                    <div class="project-info">
-                        <h3>Web App</h3>
-                        <p>Aplicación web interactiva creada con TypeScript</p>
-                        <div class="project-tags">
-                            <span>TypeScript</span>
-                            <span>HTML/CSS</span>
+                    <div class="project-header">
+                        <div class="project-number">03</div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="GitHub">↗</a>
                         </div>
-                        <a href="#" class="project-link">Ver proyecto →</a>
+                    </div>
+                    <h3>Web App</h3>
+                    <p>Aplicación web interactiva creada con TypeScript. Diseño responsive y funcionalidades dinámicas.</p>
+                    <div class="project-tags">
+                        <span>TypeScript</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="project-header">
+                        <div class="project-number">04</div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" aria-label="GitHub">↗</a>
+                        </div>
+                    </div>
+                    <h3>Juego Plataformas</h3>
+                    <p>Videojuego de plataformas 2D desarrollado en Unity. Mecánicas de salto, recolección de objetos y superación de niveles.</p>
+                    <div class="project-tags">
+                        <span>Unity</span>
+                        <span>C#</span>
+                        <span>Game Dev</span>
                     </div>
                 </article>
             </div>
         </div>
     </section>
 
-    <section id="contacto" class="section bg-light">
+    <section id="intereses" class="section bg-surface">
         <div class="container">
-            <h2 class="section-title">Contacto</h2>
-            <p class="section-text">¿Interesado en trabajar juntos? ¡Escríbeme!</p>
-            <div class="contact-links">
-                <a href="mailto:tucorreo@ejemplo.com" class="contact-item">📧 tucorreo@ejemplo.com</a>
-                <a href="#" class="contact-item">💼 LinkedIn</a>
-                <a href="#" class="contact-item">🐙 GitHub</a>
+            <div class="section-header">
+                <p class="label">AFICIONES</p>
+                <h2 class="section-title">Fuera del código</h2>
+            </div>
+            <div class="interests-grid">
+                <div class="interest-card">
+                    <span class="interest-icon">🎮</span>
+                    <h3>Videojuegos</h3>
+                    <p>Entusiasta de los juegos de acción y RPG</p>
+                </div>
+                <div class="interest-card">
+                    <span class="interest-icon">🥋</span>
+                    <h3>Judo</h3>
+                    <p>Disciplina y trabajo en equipo</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="section">
+        <div class="container">
+            <div class="section-header">
+                <p class="label">CONTACTO</p>
+                <h2 class="section-title">Hablemos</h2>
+            </div>
+            <div class="contact-content">
+                <p class="contact-text">¿Interesado en trabajar juntos o simplemente quieres saludar?</p>
+                <div class="contact-links">
+                    <a href="mailto:alberto@ejemplo.com" class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <span>alberto@ejemplo.com</span>
+                    </a>
+                    <a href="#" class="contact-item">
+                        <span class="contact-icon">💼</span>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="#" class="contact-item">
+                        <span class="contact-icon">🐙</span>
+                        <span>GitHub</span>
+                    </a>
+                </div>
             </div>
         </div>
     </section>
 
     <footer class="footer">
-        <p>© 2024 Alberto Ruiz. Todos los derechos reservados.</p>
+        <div class="container">
+            <p>© 2024 Alberto Ruiz. Todos los derechos reservados.</p>
+        </div>
     </footer>
 
     <script src="script.js"></script>

@@ -3,23 +3,23 @@ document.addEventListener('DOMContentLoaded', () => {
     const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
     const savedTheme = localStorage.getItem('theme');
 
-    if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
-        document.documentElement.setAttribute('data-theme', 'dark');
-        themeToggle.querySelector('.icon').textContent = '☀️';
-    }
-
-    themeToggle.addEventListener('click', () => {
-        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-        
+    const setTheme = (isDark) => {
         if (isDark) {
-            document.documentElement.removeAttribute('data-theme');
-            themeToggle.querySelector('.icon').textContent = '🌙';
-            localStorage.setItem('theme', 'light');
-        } else {
             document.documentElement.setAttribute('data-theme', 'dark');
             themeToggle.querySelector('.icon').textContent = '☀️';
             localStorage.setItem('theme', 'dark');
+        } else {
+            document.documentElement.removeAttribute('data-theme');
+            themeToggle.querySelector('.icon').textContent = '🌙';
+            localStorage.setItem('theme', 'light');
         }
+    };
+
+    setTheme(savedTheme === 'dark' || (!savedTheme && prefersDark));
+
+    themeToggle.addEventListener('click', () => {
+        const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+        setTheme(!isDark);
     });
 
     const observerOptions = {
@@ -36,15 +36,14 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }, observerOptions);
 
-    document.querySelectorAll('.skill-card, .project-card, .contact-item').forEach((el, index) => {
+    document.querySelectorAll('.skill-card, .project-card, .interest-card, .contact-item').forEach((el, index) => {
         el.style.opacity = '0';
-        el.style.transform = 'translateY(30px)';
-        el.style.transition = `opacity 0.6s ease ${index * 0.1}s, transform 0.6s ease ${index * 0.1}s`;
+        el.style.transform = 'translateY(20px)';
+        el.style.transition = `opacity 0.5s ease ${index * 0.05}s, transform 0.5s ease ${index * 0.05}s`;
         observer.observe(el);
     });
 
-    const links = document.querySelectorAll('a[href^="#"]');
-    links.forEach(link => {
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
         link.addEventListener('click', (e) => {
             const href = link.getAttribute('href');
             if (href !== '#') {
@@ -57,19 +56,18 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    let ticking = false;
+    const nav = document.querySelector('.navbar');
+    let lastScroll = 0;
+
     window.addEventListener('scroll', () => {
-        if (!ticking) {
-            window.requestAnimationFrame(() => {
-                const navbar = document.querySelector('.navbar');
-                if (window.scrollY > 50) {
-                    navbar.style.background = getComputedStyle(document.documentElement).getPropertyValue('--bg');
-                } else {
-                    navbar.style.background = getComputedStyle(document.documentElement).getPropertyValue('--bg');
-                }
-                ticking = false;
-            });
-            ticking = true;
+        const currentScroll = window.pageYOffset;
+        
+        if (currentScroll > 100) {
+            nav.style.background = 'rgba(6, 14, 32, 0.95)';
+        } else {
+            nav.style.background = 'rgba(6, 14, 32, 0.8)';
         }
+        
+        lastScroll = currentScroll;
     });
 });
